@@ -1,0 +1,28 @@
+Designator,Qty,Part Number,Package,Value,Board,Notes
+A1,1,,Module:RaspberryPi_Pico_Common_Unspecified,RaspberryPi_Pico,Control,Generic symbol; physical build uses Pico 2 W per portfolio
+C1,1,,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,100uF,Control,"Verify exact MPN, voltage/power rating and tolerance"
+C2,1,,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,470uF,Control,"Verify exact MPN, voltage/power rating and tolerance"
+"C3,C4,C8,C9,C10,C11,C12,C14",8,,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,0.1uF,Display,"Verify exact MPN, voltage/power rating and tolerance"
+"C5,C6,C15",3,,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,0.1uF,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J1,1,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal",Screw_Terminal_01x03,Display,"Verify exact MPN, voltage/power rating and tolerance"
+J20,1,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal",Screw_Terminal_01x03,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J2,1,,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Conn_01x04_Socket,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J3,1,,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,LEFT DOT DRIVER,Display,"Verify exact MPN, voltage/power rating and tolerance"
+J4,1,,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",IO ZERO 32 5V,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J5,1,,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,DSS3231_PINOUT,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J6,1,,Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical,BUZZER PINS,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J8,1,,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,RIGHT DOT DRIVER,Display,"Verify exact MPN, voltage/power rating and tolerance"
+J9,1,,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,USB_C_SUPPLY,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J12,1,,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,RIGHT DOT CONNECTOR,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J13,1,,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,LEFT DOT CONNECTOR,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J14,1,,Connector_PinHeader_2.54mm:PinHeader_2x19_P2.54mm_Vertical,HAT FOR IO ZERO 32,Display,"Verify exact MPN, voltage/power rating and tolerance"
+J16,1,,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,170V OUT,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J17,1,,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,5V to NIXIE,Control,"Verify exact MPN, voltage/power rating and tolerance"
+J18,1,,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,ROTARY ENCODER PINS,Control,"Verify exact MPN, voltage/power rating and tolerance"
+"J19,J21",2,,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,GND,Control,"Verify exact MPN, voltage/power rating and tolerance"
+"N1,N2,N3,N4,N5,N6,N7,N8",8,IN-14,Nixie_Footprints:nixies-us-IN-14,IN-14,Display,Verify physical installed part
+"R1,R2,R3,R4,R5,R6,R7,R8",8,,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,15k,Display,"Verify exact MPN, voltage/power rating and tolerance"
+"R9,R10,R11,R12,R14,R15,R16,R18,R19,R20,R21,R22,R23,R24",14,,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,R,Display,VALUE UNSPECIFIED in schematic - confirm before purchase or assembly
+"R13,R17",2,,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,100k,Display,"Verify exact MPN, voltage/power rating and tolerance"
+"U1,U2,U3,U4,U5,U6,U7,U8,U9,U10",10,K155NA1,Package_DIP:DIP-16_W7.62mm_Socket,K155NA1,Display,Verify physical installed part
+"U11,U12",2,74AHCT125,Package_DIP:DIP-14_W7.62mm_Socket,74AHCT125,Control,Verify physical installed part

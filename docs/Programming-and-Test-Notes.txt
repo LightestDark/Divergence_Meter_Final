@@ -1,0 +1,15 @@
+DIVERGENCE METER - PROGRAMMING AND TEST NOTES
+
+Processor: Raspberry Pi Pico 2 W. Firmware runtime: CircuitPython 10.3.1.
+Firmware package files: boot.py, code.py, clock_main.py, handoff.py. See the supplied firmware README for the boot sequence. No Wi-Fi key or settings.toml is distributed. Configure your own local network settings in settings.toml and review the static IP configuration before using it. The programming archive contains source, not factory-programming binaries.
+
+The display uses K155-series cathode decoders and 74AHCT125 buffers; those ICs do not require programming.
+
+Documented project results from the author's portfolio: input measured 4.98 V; anode rail measured around 170 V; eight tubes operational; battery-backed DS3231 keeps time; enclosure complete. The startup dot-illumination issue was addressed by initialising output latches before output enable. Power draw, weekly drift, and later firmware revisions have not been independently verified.
+
+This build has a hazardous high-voltage DC rail. Do not handle or modify the powered boards; appropriate insulation, current-limiting components and discharge procedures are essential. Only trained persons should commission or troubleshoot the high-voltage assembly.
+
+ASSEMBLY DOCUMENTATION
+The combined centroid is an export of the latest original two-outline KiCad layout, with the absolute KiCad coordinates. It includes through-hole and SMD components and is a reference, not a verified pick-and-place manufacturing job. PCBWay manufacturing must use the independently verified board-specific fabrication and placement data, confirmed package orientations, and exact component MPNs. The reference BOM contains 14 schematic resistor designators with no assigned value; additional generic parts need ratings and MPNs verified before assembly.
+
+Attribution: firmware adapted from https://github.com/alya-can-eat/divergence-meter under GPL-3.0-only. See the supplied README, source and license.

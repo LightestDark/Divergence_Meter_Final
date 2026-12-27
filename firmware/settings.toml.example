@@ -1,0 +1,7 @@
+# Copy to settings.toml on the CIRCUITPY drive and use your own credentials.
+CIRCUITPY_WIFI_SSID = "YOUR_WIFI_NAME"
+CIRCUITPY_WIFI_PASSWORD = "YOUR_WIFI_PASSWORD"
+# Optional: enable authenticated CircuitPython Web Workflow.
+# CIRCUITPY_WEB_API_PASSWORD = "YOUR_UNIQUE_PASSWORD"
+# NTP_SERVER = "pool.ntp.org"
+# DAYS_BETWEEN_DATES = '[]'
